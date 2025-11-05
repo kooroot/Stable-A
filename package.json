@@ -1,0 +1,30 @@
+{
+  "name": "stable-vault-monitor",
+  "version": "1.0.0",
+  "description": "Ethereum Mainnet Vault Monitor with Auto-Deposit",
+  "main": "stable-vault-monitor.ts",
+  "scripts": {
+    "start": "bun run stable-vault-monitor.ts",
+    "build": "bun build stable-vault-monitor.ts --compile --outfile stable-vault-monitor",
+    "test": "bun test"
+  },
+  "keywords": [
+    "ethereum",
+    "vault",
+    "monitor",
+    "defi",
+    "stable"
+  ],
+  "author": "Stable Team",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "bun-types": "latest"
+  },
+  "engines": {
+    "bun": ">=1.0.0"
+  }
+}

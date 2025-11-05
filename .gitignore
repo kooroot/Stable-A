@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Environment and config
+.env
+.env.*
+.env.config
+
+# Build outputs
+stable-vault-monitor
+*.exe
+dist/
+build/
+
+# Logs
+*.log
+logs/
+log/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+
+# Private keys - NEVER commit!
+*_private_key*
+*.key
+*.pem
