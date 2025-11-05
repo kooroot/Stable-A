@@ -46,6 +46,21 @@ deployment-mainnet/
 
 ## 🛠️ 설치
 
+### Bun 설치 (필수)
+```bash
+# macOS, Linux, WSL
+curl -fsSL https://bun.sh/install | bash
+
+# Windows (PowerShell 관리자 권한)
+powershell -c "irm bun.sh/install.ps1 | iex"
+
+# 또는 npm이 있다면
+npm install -g bun
+
+# 설치 확인
+bun --version
+```
+
 ### 방법 1: Bun으로 직접 실행
 ```bash
 # 1. 의존성 설치
